@@ -1,6 +1,6 @@
 ---
 name: sigmaos-linux-lfs-maintenance
-description: Maintain SigmaOS-linux-lfs (system): SigmaOS Linux LFS - Linux From Scratch build orchestrator
+description: "Maintain SigmaOS-linux-lfs (system): SigmaOS Linux LFS - Linux From Scratch build orchestrator"
 ---
 
 # SigmaOS-linux-lfs Maintenance & Parity Skill
