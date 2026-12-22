@@ -3,7 +3,7 @@ name = "sigmaos_linux_lfs"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS linux-lfs component"
+description = "SigmaOS Linux LFS - Linux From Scratch build orchestrator"
 
 [lib]
 name = "sigmaos_linux_lfs"
