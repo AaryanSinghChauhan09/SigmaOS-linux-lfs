@@ -7,12 +7,12 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-linux-lfs
-- **Description:** SigmaOS Linux LFS - Linux From Scratch build orchestrator
+- **Description:** Linux LFS - Linux From Scratch build orchestrator
 - **Implementation:** Rust — 2 source file(s), ~184 LOC + 1 shell script(s), ~78 LOC
 - **Language:** rust · **Maturity:** Consolidated
 - **Tests:** no `tests/` dir · **CI workflows:** 1
 - **Last commit:** chore(manifest): backfill language field (2026-12-23)
-- **Working tree:** clean
+- **Working tree:** 6 uncommitted change(s)
 
 ## Connection status
 
